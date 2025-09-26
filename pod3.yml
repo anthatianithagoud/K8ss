@@ -1,0 +1,17 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: jenkins-pod3
+  labels:
+    app: ci-cd
+    author: Ani
+spec:
+  containers:
+    - name: jenkinspod3
+      image: jenkins/jenkins
+      ports:
+        - containerPort: 8080
+          hostPort: 8686
+...
+
