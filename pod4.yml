@@ -1,0 +1,17 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: jenkins-pod
+  labels:
+    app: ci-cd
+    author: intelliqit
+spec:
+  type: NodePort
+  containers:
+    - name: myjenkins
+      image: jenkins/jenkins
+      ports:
+        - targetPort: 8080
+          nodePort: 32000
+...
